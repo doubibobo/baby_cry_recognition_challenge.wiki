@@ -1,0 +1,3 @@
+Welcome to the baby_cry_recognition_challenge wiki!
+
+调参的结果不是特别好，k-fold交叉验证选择的超参数训练全体数据集时仍然表现的不如之前的模型
